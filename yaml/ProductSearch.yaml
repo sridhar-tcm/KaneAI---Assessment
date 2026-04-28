@@ -1,0 +1,27 @@
+version: 0.1
+
+runson: win
+autosplit: true
+concurrency: 4
+maxRetries: 1
+
+runtime:
+  language: python
+  version: 3.10
+
+pre:
+  # Upgrade pip and install dependencies
+  - python -m pip install --upgrade pip
+  - pip install -r requirements.txt --cache-dir ${CACHE_DIR}
+
+mergeArtifacts: true
+
+testDiscovery:
+  type: raw
+  mode: dynamic
+  # Finds all Python test files dynamically
+  command: dir /s /b *Test.py
+
+testRunnerCommand: pytest $test
+
+jobLabel: [selenium-python, win, autosplit]

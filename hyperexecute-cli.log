@@ -1,0 +1,82 @@
+{"level":"debug","time":"2026-04-28T10:48:49.180+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-04-28T10:48:49.980+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.338} "}
+{"level":"info","time":"2026-04-28T10:48:49.980+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KQ98D4YHX7QY5B37D5VDPZH2 \n"}
+{"level":"debug","time":"2026-04-28T10:48:51.707+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-04-28T10:48:51.708+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-04-28T10:48:51.708+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: yaml/ProductSearch.yaml"}
+{"level":"debug","time":"2026-04-28T10:48:51.708+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : yaml/ProductSearch.yaml"}
+{"level":"debug","time":"2026-04-28T10:48:51.709+0530","caller":"yamlconfigmanager/setup.go:1920","msg":"Environment variable not set against the variable - CACHE_DIR mentioned in yaml"}
+{"level":"debug","time":"2026-04-28T10:48:53.484+0530","caller":"yamlconfigmanager/setup.go:2157","msg":"Autodetecting test type in files of path : C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment"}
+{"level":"debug","time":"2026-04-28T10:48:53.485+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-04-28T10:48:53.485+0530","caller":"models/HypertestYamlConfig.go:971","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-04-28T10:48:53.485+0530","caller":"models/HypertestYamlConfig.go:772","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-04-28T10:48:53.486+0530","caller":"models/HypertestYamlConfig.go:832","msg":"Runson:    \u001b[36mwin\u001b[0m"}
+{"level":"info","time":"2026-04-28T10:48:53.486+0530","caller":"models/HypertestYamlConfig.go:840","msg":"Concurrency:    \u001b[36m4\u001b[0m"}
+{"level":"info","time":"2026-04-28T10:48:53.486+0530","caller":"models/HypertestYamlConfig.go:904","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-04-28T10:48:53.487+0530","caller":"models/HypertestYamlConfig.go:984","msg":""}
+{"level":"debug","time":"2026-04-28T10:48:53.487+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-04-28T10:48:53.487+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-04-28T10:48:56.813+0530","caller":"core/lifecycle.go:527","msg":"Job ID: f30f145e-5873-4d6b-af2a-62f7750fa825"}
+{"level":"debug","time":"2026-04-28T10:48:56.813+0530","caller":"core/lifecycle.go:530","msg":"User - sridharktickingminds, triggered job with ID f30f145e-5873-4d6b-af2a-62f7750fa825 from CLI"}
+{"level":"debug","time":"2026-04-28T10:48:56.813+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-04-28T10:48:56.813+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-04-28T10:48:56.819+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-04-28T10:48:56.819+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment"}
+{"level":"debug","time":"2026-04-28T10:48:57.991+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-04-28T10:49:03.625+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 60.59 MB"}
+{"level":"debug","time":"2026-04-28T10:49:03.627+0530","caller":"core/lifecycle.go:694","msg":"Archive location: C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\hyperexecute-code-f30f145e-5873-4d6b-af2a-62f7750fa825.zip\n"}
+{"level":"debug","time":"2026-04-28T10:49:03.627+0530","caller":"storage/azure.go:60","msg":"Payload size: 60.59 MB, source path C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\hyperexecute-code-f30f145e-5873-4d6b-af2a-62f7750fa825.zip"}
+{"level":"debug","time":"2026-04-28T10:49:03.628+0530","caller":"utils/azcopy.go:133","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-04-28T10:49:03.801+0530","caller":"utils/azcopy.go:90","msg":"Downloading dependency to upload files"}
+{"level":"info","time":"2026-04-28T10:49:14.700+0530","caller":"utils/azcopy.go:108","msg":"✔ Dependency binary downloaded successfully"}
+{"level":"debug","time":"2026-04-28T10:49:14.700+0530","caller":"utils/azcopy.go:184","msg":"returning from fallback"}
+{"level":"debug","time":"2026-04-28T10:49:26.813+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: f30f145e-5873-4d6b-af2a-62f7750fa825. Fetching from APIs"}
+{"level":"debug","time":"2026-04-28T10:49:27.109+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 11.2707\r3.1 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 121.8886\r3.1 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 77.5928 \r72.3 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 25.2849\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 6.2904\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.2\n, stderr: "}
+{"level":"info","time":"2026-04-28T10:49:27.109+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\hyperexecute-code-f30f145e-5873-4d6b-af2a-62f7750fa825.zip upload completed in 23.4829229s"}
+{"level":"debug","time":"2026-04-28T10:49:27.110+0530","caller":"receptionmanager/setup.go:284","msg":"only one runtime entry detected, mapping it to older yaml format"}
+{"level":"debug","time":"2026-04-28T10:49:27.111+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 1, switching to new yaml format"}
+{"level":"debug","time":"2026-04-28T10:49:27.111+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-04-28T10:49:27.111+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.89 kB, source path C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-04-28T10:49:29.407+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0155\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-04-28T10:49:29.408+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\.updatedhyperexecute.yaml upload completed in 2.2962477s"}
+{"level":"debug","time":"2026-04-28T10:49:29.415+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: C:\\Users\\HP\\PycharmProjects\\KaneAi-assesment\\hyperexecute-code-f30f145e-5873-4d6b-af2a-62f7750fa825.zip\n"}
+{"level":"debug","time":"2026-04-28T10:49:29.415+0530","caller":"storage/azure.go:60","msg":"Payload size: 494 B, source path yaml\\mask-f30f145e-5873-4d6b-af2a-62f7750fa825.yaml"}
+{"level":"debug","time":"2026-04-28T10:49:31.704+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.002\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-04-28T10:49:31.704+0530","caller":"storage/azure.go:123","msg":"File: yaml\\mask-f30f145e-5873-4d6b-af2a-62f7750fa825.yaml upload completed in 2.2887546s"}
+{"level":"info","time":"2026-04-28T10:49:33.006+0530","caller":"jobmanager/sse_setup.go:86","msg":"\nJob f30f145e-5873-4d6b-af2a-62f7750fa825 has INITIATED"}
+{"level":"info","time":"2026-04-28T10:49:33.007+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f30f145e-5873-4d6b-af2a-62f7750fa825\n"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3092209-1777353572881697526OFN"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3092209-1777353572881697526OFN"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3092209-1777353572885540550XQV"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3092209-1777353572885540550XQV"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3092209-1777353572889473543IJU"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3092209-1777353572889473543IJU"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3092209-1777353572893372872ALC"}
+{"level":"debug","time":"2026-04-28T10:49:34.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3092209-1777353572893372872ALC"}
+{"level":"debug","time":"2026-04-28T10:50:04.059+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: f30f145e-5873-4d6b-af2a-62f7750fa825. Fetching from APIs"}
+{"level":"debug","time":"2026-04-28T10:50:05.719+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-04-28T10:50:06.412+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n FAILED \n"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  0s"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    0s"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          4"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             0s"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         0"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.413+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.414+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-04-28T10:50:06.414+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         0"}
+{"level":"info","time":"2026-04-28T10:50:06.414+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-04-28T10:50:06.417+0530","caller":"core/lifecycle.go:924","msg":"Context canceled"}
+{"level":"info","time":"2026-04-28T10:50:06.417+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-04-28T10:50:06.418+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-04-28T10:50:06.417+0530","caller":"core/lifecycle.go:927","msg":"Stopping pipeline gracefully"}
+{"level":"info","time":"2026-04-28T10:50:06.418+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f30f145e-5873-4d6b-af2a-62f7750fa825\n"}
+{"level":"debug","time":"2026-04-28T10:50:06.419+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-04-28T10:50:06.420+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-04-28T10:50:06.420+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-04-28T10:50:06.420+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}

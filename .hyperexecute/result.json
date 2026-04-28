@@ -1,0 +1,72 @@
+{
+    "id": "f30f145e-5873-4d6b-af2a-62f7750fa825",
+    "remark": "trial limit exhausted",
+    "created_at": "2026-04-28T05:18:56Z",
+    "update_at": "2026-04-28T05:19:33Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "0001-01-01T00:00:00Z",
+    "end_time": "0001-01-01T00:00:00Z",
+    "summary": {
+        "total_time": 0,
+        "execution_time": 0,
+        "total_tasks": 4,
+        "build_time_consumed": 0,
+        "jobTestExecutionTime": "0s",
+        "failed_tasks": 0,
+        "total_stage_info": {},
+        "status": "failed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f30f145e-5873-4d6b-af2a-62f7750fa825"
+    },
+    "tasks": [
+        {
+            "id": "HYPW-3092209-1777353572881697526OFN",
+            "os": "win",
+            "status": "queued",
+            "debug": false,
+            "created_at": "2026-04-28T05:19:33Z",
+            "update_at": "2026-04-28T05:19:33Z",
+            "start_time": "0001-01-01T00:00:00Z",
+            "end_time": "0001-01-01T00:00:00Z",
+            "group_number": 1,
+            "stages": null
+        },
+        {
+            "id": "HYPW-3092209-1777353572885540550XQV",
+            "os": "win",
+            "status": "queued",
+            "debug": false,
+            "created_at": "2026-04-28T05:19:33Z",
+            "update_at": "2026-04-28T05:19:33Z",
+            "start_time": "0001-01-01T00:00:00Z",
+            "end_time": "0001-01-01T00:00:00Z",
+            "group_number": 2,
+            "stages": null
+        },
+        {
+            "id": "HYPW-3092209-1777353572889473543IJU",
+            "os": "win",
+            "status": "queued",
+            "debug": false,
+            "created_at": "2026-04-28T05:19:33Z",
+            "update_at": "2026-04-28T05:19:33Z",
+            "start_time": "0001-01-01T00:00:00Z",
+            "end_time": "0001-01-01T00:00:00Z",
+            "group_number": 3,
+            "stages": null
+        },
+        {
+            "id": "HYPW-3092209-1777353572893372872ALC",
+            "os": "win",
+            "status": "queued",
+            "debug": false,
+            "created_at": "2026-04-28T05:19:33Z",
+            "update_at": "2026-04-28T05:19:33Z",
+            "start_time": "0001-01-01T00:00:00Z",
+            "end_time": "0001-01-01T00:00:00Z",
+            "group_number": 4,
+            "stages": null
+        }
+    ],
+    "test_ids": null
+}
